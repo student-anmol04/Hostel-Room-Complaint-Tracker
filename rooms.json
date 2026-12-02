@@ -1,0 +1,14 @@
+{
+  "A-104": {
+    "room_no": "A-104",
+    "block": "A",
+    "capacity": 4,
+    "occupants": []
+  },
+  "101": {
+    "room_no": "101",
+    "block": "A",
+    "capacity": 4,
+    "occupants": []
+  }
+}
